@@ -5,7 +5,20 @@ A full-stack **Expense Tracker** web application built with **Java Servlets, JSP
 ## 🖼️ Screenshots
 
 **Login Page** — Sign in / Sign up with email & password
+<img width="1349" height="596" alt="image" src="https://github.com/user-attachments/assets/05e867c0-4284-45ad-a3f0-4d95b1f0bad6" />
+<img width="590" height="558" alt="image" src="https://github.com/user-attachments/assets/f40955cb-beef-49a4-bb7b-f77a30de3d6a" />
+
+
 **Dashboard** — Monthly income & expenses, card overview, income vs. expense chart, and category-wise expense breakdown
+<img width="1362" height="598" alt="image" src="https://github.com/user-attachments/assets/ee40353f-773b-40a2-90ee-6432ab9b06e0" />
+<img width="1366" height="607" alt="image" src="https://github.com/user-attachments/assets/a6110128-221a-4a1f-9497-be77ee37aa72" />
+<img width="1340" height="377" alt="image" src="https://github.com/user-attachments/assets/80771e90-60d8-4c33-b7a8-658a594d2db0" />
+<img width="750" height="555" alt="image" src="https://github.com/user-attachments/assets/08fb1219-3c7d-447a-80ad-c1aafb3830d5" />
+<img width="787" height="579" alt="image" src="https://github.com/user-attachments/assets/80c28e5f-d0d3-4dbe-bd38-4656da11c46d" />
+
+
+
+
 
 ## ✨ Features
 
